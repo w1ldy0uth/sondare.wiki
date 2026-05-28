@@ -16,5 +16,6 @@ Note 2: from v1.0.3 and continuing every changelog will point to the respective 
 - [[v0.1.1]]
 
 ## Initial release v1.0.x (May 2026)
-
+- [[v1.0.1]]
+- [[v1.0.2]]
 - [v1.0.3](https://github.com/w1ldy0uth/sondare/releases/tag/v1.0.3)
