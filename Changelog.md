@@ -7,6 +7,8 @@ Note 2: from v1.0.3 and continuing every changelog will point to the respective 
 ## Initial development v0.0.x (2020 - 2021)
 
 - [[v0.0.1]]
+- [[v0.0.2]]
+- [[v0.0.3]]
 
 ## Rework v0.1.x (September 2023)
 
