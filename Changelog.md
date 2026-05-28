@@ -12,6 +12,9 @@ Note 2: from v1.0.3 and continuing every changelog will point to the respective 
 
 ## Rework v0.1.x (September 2023)
 
+- [[v0.1.0]]
+- [[v0.1.1]]
+
 ## Initial release v1.0.x (May 2026)
 
 - [v1.0.3](https://github.com/w1ldy0uth/sondare/releases/tag/v1.0.3)
