@@ -1,1 +1,3 @@
-Future releases and plans for new features and improvements
+Future releases and plans for new features and improvements. 
+
+Treat this page as an approximate plan for future releases, as it's forming while actively testing by community, so anything could be changed in terms of direction of development.
