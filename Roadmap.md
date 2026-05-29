@@ -5,7 +5,7 @@ Treat this page as an approximate plan for future releases, as it's forming whil
 ## v1.0.x
 
 - [x] [[v1.0.4]]
-- [ ] [[v1.0.5]]
+- [x] [[v1.0.5]]
 - [ ] [[v1.0.6]]
 
 ## v1.1.x
