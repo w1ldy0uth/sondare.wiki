@@ -6,7 +6,7 @@ Treat this page as an approximate plan for future releases, as it's forming whil
 
 - [x] [[v1.0.4]]
 - [x] [[v1.0.5]]
-- [ ] [[v1.0.6]]
+- [x] [[v1.0.6]]
 
 ## v1.1.x
 
@@ -27,4 +27,5 @@ This features are currently in a r&d stage and not landed in any future releases
 - `graph` breakdown by two modes (`active`/`passive`, assuming that the current implementation is already an active topology gather)
   - `passive` for topology gathering via traffic sniffing
 - GUI alongside with CLI
-  - possible online topology construction
+  - possible online topology construction and monitoring
+- (*further future plans*) replacing Scapy with an own packet manipulation backend in Rust or C 
