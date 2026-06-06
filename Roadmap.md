@@ -10,13 +10,13 @@ Treat this page as an approximate plan for future releases, as it's forming whil
 
 ## v1.1.x
 
-- [ ] [[v1.1.0]]
+- [x] [[v1.1.0]]
 
 ## Potential future features
 
 This features are currently in a r&d stage and not landed in any future releases but could possibly be planned
 
-- `audit` command combining `arp` + `ping` + `udp` + `tcp` + `os` + `trace` into a single report
+- `audit` command combining `arp` + `ndp` + `ping` + `udp` + `tcp` + `os` + `trace` + `tls` into a single report
   - possible option for report output format (JSON/HTML/XML)
   - possible `diff` mode to compare reports
 - `snmp` command for probing routers, switches, modems, NAS, etc.
@@ -28,4 +28,4 @@ This features are currently in a r&d stage and not landed in any future releases
   - `passive` for topology gathering via traffic sniffing
 - GUI alongside with CLI
   - possible online topology construction and monitoring
-- (*further future plans*) replacing Scapy with an own packet manipulation backend in Rust or C 
+- (*v2.x.x*) replacing Scapy with an own packet manipulation backend in Rust or C 
