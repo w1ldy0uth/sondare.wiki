@@ -24,4 +24,4 @@ Note 2: from v1.0.3 and continuing every changelog will point to the respective 
 - [v1.0.6](https://github.com/w1ldy0uth/sondare/releases/tag/v1.0.6)
 
 ## IPv6 adoption and further improvements (June 2026)
-[v1.1.0](https://github.com/w1ldy0uth/sondare/releases/tag/v1.1.0)
+- [v1.1.0](https://github.com/w1ldy0uth/sondare/releases/tag/v1.1.0)
