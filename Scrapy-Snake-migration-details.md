@@ -1,5 +1,3 @@
-# sondare - Backend Migration Plan
-
 **Status:** Pre Development
 
 **Author:** Ivan w1ldy0uth Shurygin
