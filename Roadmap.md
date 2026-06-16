@@ -28,4 +28,3 @@ This features are currently in a r&d stage and not landed in any future releases
   - `passive` for topology gathering via traffic sniffing
 - GUI alongside with CLI
   - possible online topology construction and monitoring
-- (*v2.x.x*) replacing Scapy with an own packet manipulation backend in Rust or C 
