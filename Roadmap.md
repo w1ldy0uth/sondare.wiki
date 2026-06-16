@@ -12,6 +12,10 @@ Treat this page as an approximate plan for future releases, as it's forming whil
 
 - [x] [[v1.1.0]]
 
+## v1.2.x
+
+- [ ] [[v1.2.0 Scrapy Snake]]
+
 ## Potential future features
 
 This features are currently in a r&d stage and not landed in any future releases but could possibly be planned
